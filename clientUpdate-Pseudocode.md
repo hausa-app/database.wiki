@@ -1,8 +1,6 @@
 
 
     checkForUpdate() {
-	
-
         Date lastServerUpdate = getDateOfLastUpdate()
         if (lastClientUpdate <  lastServerUpdate) {
             Liste<DatabaseEntry> needsToBeUpdated = getEntriesNewerThan(lastClientUpdate)
@@ -23,8 +21,6 @@
 
     String getPicFileFromServer(URL url) {
         // Image image = http Anfrage + Download der Datei
-
         return pathClient
-
     }
 
